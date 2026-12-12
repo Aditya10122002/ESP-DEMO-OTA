@@ -6,7 +6,7 @@
 #include <HTTPClient.h>
 #include <HTTPUpdate.h>
 
-#define FW_VERSION    "1.0.2"
+#define FW_VERSION    "1.0.3"
 #define AP_SSID       "ESP32-Setup"
 #define RESET_PIN     0                      // hold BOOT 3s at power-on to wipe WiFi
 #define CHECK_EVERY   (60UL * 1000UL)        // 1 min for demo
@@ -134,7 +134,7 @@ void loop() {
   // ---- your app code ----
   if (millis() - lastPrint > 500) {
     lastPrint = millis();
-    Serial.println("OTA UPDATE DONE #######");
+    Serial.println("Time to go home");
   }
   // -----------------------
 
